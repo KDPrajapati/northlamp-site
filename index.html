@@ -164,6 +164,13 @@
   .hero-copy{position:relative;width:100%;padding-bottom:clamp(40px,9svh,96px)}
   .hero .lamp{margin:0 0 var(--s2)}
   .hero h1{font-size:clamp(44px,7.4vw,112px);line-height:.98;letter-spacing:-.03em;font-weight:600;margin:0 0 var(--s5);max-width:11ch}
+  .sum{list-style:none;margin:var(--s4) 0 var(--s5);padding:0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);max-width:960px}
+  .sum li{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,1.5fr);gap:var(--s3);align-items:baseline;padding:var(--s3) 0}
+  .sum li+li{border-top:1px solid var(--line)}
+  .sum .n{font-family:var(--display);font-size:20px;font-weight:600;color:var(--ink)}.sum .n span{font-weight:400}
+  .sum .w{font-size:16px;color:var(--muted)}
+  .sum .p{font-size:17px;font-weight:600}.sum .p span{font-weight:400}
+  @media (max-width:640px){.sum li{grid-template-columns:1fr;gap:2px}}
   .ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s4);margin-top:var(--s4)}
   .rung{border-top:1px solid var(--line-2);padding-top:var(--s3)}
   .rung h3{margin:0 0 var(--s2)}.rung p{margin:0 0 var(--s2);font-size:16px}
@@ -178,6 +185,9 @@
   .hero .hero-line{font-size:clamp(20px,2vw,26px);line-height:1.3;margin:calc(-1 * var(--s3)) 0 var(--s5);max-width:40ch}
   .hero .btn{padding:18px 34px;border-radius:999px;font-size:18px}
   .cta .demo{display:inline-block;margin-left:var(--s4);padding:18px 0;font-size:18px;font-weight:500;color:inherit;text-decoration:underline;text-underline-offset:4px}
+  @media (max-width:640px){.cta .demo{margin-left:0}}
+  .hero .dl-note{font-size:15px;color:var(--muted);margin:var(--s2) 0 var(--s3)}
+  .hero .dl-note a{color:inherit}
   .hero-more{padding:0 0 var(--s7)}
   .hero-more .sub{font-family:var(--display);font-size:clamp(22px,2.4vw,34px);line-height:1.3;color:var(--ink);max-width:36ch}
   .tm{font-size:.62em;line-height:0;vertical-align:.85em;letter-spacing:0;margin-left:.15em;font-weight:400}
@@ -248,6 +258,7 @@
     <nav class="nav" aria-label="Page">
       <a href="#owners">What it shows</a>
       <a href="#plans">Prices</a>
+      <a data-goatcounter-click="download-2" class="nav-dl" href="https://github.com/KDPrajapati/NORTHLAMP-Releases/releases/latest">Download</a>
       <a data-goatcounter-click="demo-1" class="nav-dl" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">Book a demo</a>
     </nav>
   </div>
@@ -259,7 +270,8 @@
   <div class="wrap hero-copy">
       <h1>See who owes you and what is running low.</h1>
       <p class="hero-line">NORTHLAMP is a Windows app for owners of trading and manufacturing businesses. It reads the accounting software you already use and never writes to it. Free shows who owes you. Pro adds stock and restock alerts.</p>
-      <div class="cta"><a data-goatcounter-click="demo-2" class="btn" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">Book a demo on WhatsApp</a></div>
+      <div class="cta"><a data-goatcounter-click="demo-2" class="btn" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">Book a demo on WhatsApp</a><a data-goatcounter-click="download-3" class="demo" href="https://github.com/KDPrajapati/NORTHLAMP-Releases/releases/latest">Download for Windows</a></div>
+      <p class="dl-note">The Setup .exe is on the next page. Windows may warn that the publisher is unknown: choose More info, then Run anyway.<br>Free needs a key or access code: <a data-goatcounter-click="key-2" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20free%20key.">ask on WhatsApp</a>.</p>
       <p class="trust">Read-only by design. Already in use at an early customer site.</p>
       <figure class="shot-one">
       <div class="frame"><div class="bar" aria-hidden="true"><img src="shared/assets/northlamp_mark_starC.svg" alt=""></div><span class="view"><a class="shot-link" href="shared/shots/today_u58.png"><picture><source media="(max-width:640px)" srcset="shared/shots/today_u58_card.png" width="1152" height="296"><img src="shared/shots/today_u58.png" width="1600" height="854" alt="The To act on screen on a demo book. The date and this month's sales come first, then the first card, Chase top 3 first, with a Chase payments button. Below it: Hold steady, Hold prices, Safe to spend &#8377;8.30L, and 5 clients to call."></picture></a></span></div>
@@ -291,6 +303,12 @@
 <section class="band white" id="plans" aria-labelledby="plans-h">
   <div class="wrap">
     <h2 id="plans-h">Start with the facts. Grow to the whole group.</h2>
+    <ul class="sum" aria-label="Plans and prices">
+      <li><span class="n">Free: <span>See the business</span></span><span class="w">A first look at the business</span><span class="p">&#8377;0</span></li>
+      <li><span class="n">Pro: <span>Trade with an edge</span></span><span class="w">One trading company</span><span class="p">&#8377;24,000 once <span>then &#8377;6,000 a year</span></span></li>
+      <li><span class="n">Enterprise: <span>Make at scale</span></span><span class="w">Makers, up to three warehouses, or a team</span><span class="p">&#8377;1,20,000 once <span>then &#8377;30,000 a year</span></span></li>
+      <li><span class="n">Tycoon: <span>Own several</span></span><span class="w">Up to three businesses</span><span class="p">&#8377;2,00,000 once <span>then &#8377;50,000 a year</span></span></li>
+    </ul>
     <div class="f2 c" id="finder"><form><h3 id="fq">Which one is you?</h3><fieldset aria-labelledby="fq"><div class="rows"><label><input type="radio" name="p" value="Free"><span>I want a first clear look at my business</span></label><label><input type="radio" name="p" value="Pro"><span>I run one trading company, on my own or with my CA</span></label><label><input type="radio" name="p" value="Enterprise"><span>I make goods, run several locations, or share the figures with a team</span></label><label><input type="radio" name="p" value="Tycoon"><span>I own several businesses</span></label></div></fieldset></form><div class="ans" id="ans" role="status" aria-live="polite"><p>Pick the line that fits and your plan shows here.</p></div></div>
     <div class="ladder" id="ladder">
       <div class="rung">
@@ -389,6 +407,33 @@
   </div>
 </section>
 
+<style>
+.faq{max-width:75ch;margin-top:var(--s4);border-top:1px solid var(--line-2)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font:500 19px/1.35 var(--display);padding:16px 0;min-height:44px}
+.faq details p{margin:0 0 var(--s3);font-size:16px}
+</style>
+<section class="band" id="help" aria-labelledby="help-h">
+  <div class="wrap">
+    <h2 id="help-h">Questions and fixes</h2>
+    <div class="faq">
+      <details><summary>Why does Windows say the publisher is unknown?</summary>
+        <p>The installer is not code-signed yet, so Windows cannot show a publisher name. Choose More info, then Run anyway. If your browser warns first, choose Keep. On a work PC, Run anyway may be missing; ask your IT team. Download it only from this page.</p></details>
+      <details><summary>Smart App Control blocked NORTHLAMP. What now?</summary>
+        <p>Smart App Control blocks apps that are not signed, and NORTHLAMP is not signed yet. While Smart App Control is on, NORTHLAMP will not open, even after it is installed.</p>
+        <p>To use NORTHLAMP, open Windows Security, then App &amp; browser control, then Smart App Control settings, and turn it off. On an up-to-date Windows 11 you can turn it back on later, but NORTHLAMP will then be blocked until a signed version is out.</p>
+        <p>On a PC your IT team manages, <a data-goatcounter-click="demo-6" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">book a demo</a> and we set it up with you.</p></details>
+      <details><summary>The app cannot find my accounting software.</summary>
+        <p>Open your accounting software on its PC, load the company, and switch on its XML port (9000 unless you changed it). In NORTHLAMP, open Import data, then Connect, check the PC name and port, and press Test connection. Then go to Read and check and press Sync this company.</p></details>
+      <details><summary>My key or access code is refused.</summary>
+        <p>Paste the whole key or access code as you got it, or open the .license file we sent. If the app still refuses it, send us a screenshot of its message on WhatsApp.</p></details>
+      <details><summary>Where does my data stay?</summary>
+        <p>On your PC. NORTHLAMP reads your books and never writes to them. Out of the box it looks for a new version once a week and, with a licence key, checks in once a day. Neither sends anything from your books. Settings, Internet access lists every connection, what it sends and where, and each one has its own switch.</p></details>
+      <details><summary>How do I update?</summary>
+        <p>Settings shows the version you have. The app looks for a new one once a week. To check now, press Check for a new version. On a paid plan, first tick the box that lets update checks through. Every version is on the download page.</p></details>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
