@@ -251,6 +251,19 @@
 @media (max-width:760px){.hero{padding-top:124px}.hero-copy{padding-top:0;padding-bottom:0}.hero h1{font-size:32px}.hero .shot-one{margin-top:var(--s4)}}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "NORTHLAMP", "operatingSystem": "Windows (64-bit)", "applicationCategory": "BusinessApplication", "description": "A Windows app for owners of trading and manufacturing businesses. It reads your books and never writes to them.", "url": "https://northlamp.in/", "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "INR"}, {"@type": "Offer", "name": "Pro", "price": "24000", "priceCurrency": "INR"}, {"@type": "Offer", "name": "Enterprise", "price": "120000", "priceCurrency": "INR"}, {"@type": "Offer", "name": "Tycoon", "price": "200000", "priceCurrency": "INR"}], "publisher": {"@type": "Organization", "name": "NORTHLAMP", "url": "https://northlamp.in/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does Windows say the publisher is unknown?", "acceptedAnswer": {"@type": "Answer", "text": "The installer is not code-signed yet, so Windows cannot show a publisher name. Choose More info, then Run anyway. If your browser warns first, choose Keep. On a work PC, Run anyway may be missing; ask your IT team. Download it only from this page."}}, {"@type": "Question", "name": "Smart App Control blocked NORTHLAMP. What now?", "acceptedAnswer": {"@type": "Answer", "text": "Smart App Control blocks apps that are not signed, and NORTHLAMP is not signed yet. While Smart App Control is on, NORTHLAMP will not open, even after it is installed. To use NORTHLAMP, open Windows Security, then App & browser control, then Smart App Control settings, and turn it off. On an up-to-date Windows 11 you can turn it back on later, but NORTHLAMP will then be blocked until a signed version is out. On a PC your IT team manages, book a demo and we set it up with you."}}, {"@type": "Question", "name": "The app cannot find my accounting software.", "acceptedAnswer": {"@type": "Answer", "text": "Open your accounting software on its PC, load the company, and switch on its XML port (9000 unless you changed it). In NORTHLAMP, open Import data, then Connect, check the PC name and port, and press Test connection. Then go to Read and check and press Sync this company."}}, {"@type": "Question", "name": "My key or access code is refused.", "acceptedAnswer": {"@type": "Answer", "text": "Paste the whole key or access code as you got it, or open the .license file we sent. If the app still refuses it, send us a screenshot of its message on WhatsApp."}}, {"@type": "Question", "name": "Where does my data stay?", "acceptedAnswer": {"@type": "Answer", "text": "On your PC. NORTHLAMP reads your books and never writes to them. Out of the box it looks for a new version once a week and, with a licence key, checks in once a day. Neither sends anything from your books. Settings, Internet access lists every connection, what it sends and where, and each one has its own switch."}}, {"@type": "Question", "name": "How do I update?", "acceptedAnswer": {"@type": "Answer", "text": "Settings shows the version you have. The app looks for a new one once a week. To check now, press Check for a new version. On a paid plan, first tick the box that lets update checks through. Every version is on the download page."}}]}</script>
+<style>
+.rung .renew{font-size:15px}
+.rung .btn.plan{display:block;text-align:center;margin:0 0 var(--s3);padding:14px 12px;font-size:16px;min-height:48px}
+.three{max-width:75ch}
+.last .btn{padding:18px 34px;border-radius:999px;font-size:18px}
+.thumb{display:none}
+@media (min-width:1025px){.ladder{row-gap:0}.rung{display:grid;grid-template-rows:subgrid;grid-row:span 8}.rung>*{align-self:start}}
+#data .faq{border-top:0;margin-top:0}
+@media (max-width:640px){
+  .thumb:not([hidden]){display:flex;align-items:center;justify-content:center;position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;min-height:52px;padding:0 16px;border-radius:999px;font-size:18px}
+  .last .btn{display:block;text-align:center;padding:18px 16px}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -305,18 +318,14 @@
 <section class="band white" id="plans" aria-labelledby="plans-h">
   <div class="wrap">
     <h2 id="plans-h">Start with the facts. Grow to the whole group.</h2>
-    <ul class="sum" aria-label="Plans and prices">
-      <li><span class="n">Free: <span>See the business</span></span><span class="w">A first look at the business</span><span class="p">&#8377;0</span></li>
-      <li><span class="n">Pro: <span>Trade with an edge</span></span><span class="w">One trading company</span><span class="p">&#8377;24,000 once <span>then &#8377;6,000 a year</span></span></li>
-      <li><span class="n">Enterprise: <span>Make at scale</span></span><span class="w">Makers, up to three warehouses, or a team</span><span class="p">&#8377;1,20,000 once <span>then &#8377;30,000 a year</span></span></li>
-      <li><span class="n">Tycoon: <span>Own several</span></span><span class="w">Up to three businesses</span><span class="p">&#8377;2,00,000 once <span>then &#8377;50,000 a year</span></span></li>
-    </ul>
     <div class="f2 c" id="finder"><form><h3 id="fq">Which one is you?</h3><fieldset aria-labelledby="fq"><div class="rows"><label><input type="radio" name="p" value="Free"><span>I want a first clear look at my business</span></label><label><input type="radio" name="p" value="Pro"><span>I run one trading company, on my own or with my CA</span></label><label><input type="radio" name="p" value="Enterprise"><span>I make goods, run several locations, or share the figures with a team</span></label><label><input type="radio" name="p" value="Tycoon"><span>I own several businesses</span></label></div></fieldset></form><div class="ans" id="ans" role="status" aria-live="polite"><p>Pick the line that fits and your plan shows here.</p></div></div>
     <div class="ladder" id="ladder">
       <div class="rung">
         <h3>Free: See the business</h3>
         <p class="price">&#8377;0</p>
+        <p class="renew">Nothing to renew.</p>
         <p class="for">For owners taking a first clear read of the business.</p>
+        <a class="btn plan" data-goatcounter-click="key-plan" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20free%20key.">Ask for a free key</a>
         <p>Your sales, clients and money owed, laid out the way an owner reads them.</p>
         <ul>
           <li>Who owes you, and how late each one is</li>
@@ -328,41 +337,41 @@
       <div class="rung">
         <h3>Pro: Trade with an edge</h3>
         <p class="price">&#8377;24,000 once<span>then &#8377;6,000 a year for updates and support</span></p>
+        <p class="renew">Not renewing never stops the app. It stops new updates and support.</p>
         <p class="for">For the owner-operator running a single trading company.</p>
+        <a class="btn plan" data-goatcounter-click="demo-plan-pro" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo%20of%20Pro.">Book a demo of Pro</a>
         <p>Reads your books live, with reorder lists, purchases and payment reminders, for you and your CA.</p>
         <ul>
           <li>A live link to your books</li>
           <li>Stock, and restock alerts for what is running low</li>
-          <li>One login, plus a free read-only login for your CA</li>
           <li>Payment reminders with the WhatsApp message ready to send</li>
-          <li>A pricing strategy for each client, profit planning and billing verification</li>
           <li>Supply chain: buying, purchase orders and reorder lists, suppliers ranked by how much you buy, a dispatch planner that learns your transporters, and free stock after open sales orders</li>
-          <li>Clients and products ranked, rival brands compared, and Ask answering in plain English</li>
           <li>A stock plan: what to order now and what has not sold</li>
-          <li>A monthly Owner Review of profit, actions and dues</li>
         </ul>
         <p class="next">Pro is one owner&rsquo;s view. Enterprise puts the whole company on it.</p>
       </div>
       <div class="rung">
         <h3>Enterprise: Make at scale</h3>
         <p class="price">&#8377;1,20,000 once<span>then &#8377;30,000 a year for updates and support</span></p>
+        <p class="renew">Not renewing never stops the app. It stops new updates and support.</p>
         <p class="for">For manufacturers and distributors running production, warehouses and dispatch.</p>
-        <p>Adds raw material to buy, bank and cash, team rankings, 10 logins and up to three warehouses of the same firm*.</p>
+        <a class="btn plan" data-goatcounter-click="demo-plan-enterprise" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo%20of%20Enterprise.">Book a demo of Enterprise</a>
+        <p>Adds production planning, bank and cash, team rankings, 10 logins and up to three warehouses of the same firm*.</p>
         <ul>
           <li>Production: a queue worked out from open orders, a demand forecast, and the recipe and yield each line learns per unit made</li>
-          <li>Supply chain, in full: raw materials, the material your recorded runs used checked against the store, and days of cover</li>
-          <li>The floor: the workflow board, where the hours went, and the manufacturer rollup</li>
+          <li>Supply chain: record production runs and learn each recipe. For panel makers, the raw material to buy</li>
           <li>Operations: WhatsApp orders read in, what was asked for but not supplied, and orders that went out in more than one dispatch listed</li>
           <li>The money: bank balance, cash calendar, what you can afford to buy, MSME defaulter notices</li>
           <li>The controls: GST audit, team rankings, client KYC, win-back, the client map and the House Analyst</li>
         </ul>
-        <p class="next">Also on Enterprise: suppliers ranked on price, on-time delivery and lead time, and a ship date for each open order from how fast each line makes it.</p>
         <p class="next">One company runs on Enterprise. A group needs one seat above it.</p>
       </div>
       <div class="rung">
         <h3>Tycoon: Own several</h3>
         <p class="price">&#8377;2,00,000 once<span>then &#8377;50,000 a year for updates and support</span></p>
+        <p class="renew">Not renewing never stops the app. It stops new updates and support.</p>
         <p class="for">For group owners running several businesses.</p>
+        <a class="btn plan" data-goatcounter-click="demo-plan-tycoon" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo%20of%20Tycoon.">Book a demo of Tycoon</a>
         <p>Three businesses with up to three warehouses each*, 25 logins, the group overview and the compliance calendar. Any mix of trades, each with its own books, from one install.</p>
         <ul>
           <li>Portfolio: every company on one screen</li>
@@ -371,41 +380,34 @@
           <li>Each company in its own window</li>
           <li>Everything in Enterprise, for the whole group</li>
         </ul>
-        <p class="next">Also on Tycoon: one morning list across every company, most urgent first, and Rules watch, which shows new RBI notices and tax news with the source and date of each, marked when no official source confirms it. Rules watch stays off until you turn it on.</p>
       </div>
     </div>
-    <details class="allf"><summary>These features, plan by plan</summary><div class="allf-g"><div><h3>Free</h3><ul><li>Who owes you, oldest debt first</li></ul></div><div><h3>Pro adds</h3><ul><li>Who to chase first</li><li>What your clients buy more or less of than before</li><li>Which clients moved to which product groups</li><li>Clients and products ranked, with growth on last year</li><li>Suppliers ranked by how much you buy</li><li>Products selling below breakeven, named</li><li>Every sale checked against the price that client agreed</li><li>Your rivals&rsquo; prices, kept beside your own</li><li>Businesses near your towns that are not yet on your book</li><li>What is running low, and a reorder built for you</li><li>Each item you buy: its rate over the months, by supplier</li><li>Today&rsquo;s dispatch: which transporter takes which order</li><li>A stock plan: what to order now and what has not sold</li><li>A monthly Owner Review of profit, actions and dues</li></ul></div><div><h3>Enterprise adds</h3><ul><li>Cash calendar: the next four weeks in and out</li><li>Can you afford this purchase, answered in one card</li><li>Late-payment interest owed to you as a registered MSME</li><li>Salespeople ranked by sales, collections, margin and new clients</li><li>One score per salesperson, on weights you set</li><li>Each salesperson&rsquo;s products, best product and collection rate</li><li>Sales targets, and the year so far against them</li><li>Contests with prizes: new clients, collection, one product, profit</li><li>Your clients by town, sized by sales</li><li>The towns each salesperson reaches, on a map</li><li>Clients overdue for an order, sorted into who is worth a call</li><li>A production queue, recipes and a demand forecast</li><li>WhatsApp orders read in; what was asked for and not supplied</li><li>Findings from your books, raised before you ask</li></ul></div><div><h3>Tycoon adds</h3><ul><li>A compliance calendar of what is due</li></ul></div></div></details>
+    <details class="allf"><summary>Every feature, plan by plan</summary><div class="allf-g"><div><h3>Free</h3><ul><li>Who owes you, and how late each one is</li><li>Volume target calculator</li><li>One company</li><li>Who owes you, oldest debt first</li></ul></div><div><h3>Pro adds</h3><ul><li>A live link to your books</li><li>Stock, and restock alerts for what is running low</li><li>One login, plus a free read-only login for your CA</li><li>Payment reminders with the WhatsApp message ready to send</li><li>A pricing strategy for each client, profit planning and billing verification</li><li>Supply chain: buying, purchase orders and reorder lists, suppliers ranked by how much you buy, a dispatch planner that learns your transporters, and free stock after open sales orders</li><li>Clients and products ranked, rival brands compared, and Ask answering in plain English</li><li>A stock plan: what to order now and what has not sold</li><li>A monthly Owner Review of profit, actions and dues</li><li>Who to chase first</li><li>What your clients buy more or less of than before</li><li>Which clients moved to which product groups</li><li>Clients and products ranked, with growth on last year</li><li>Suppliers ranked by how much you buy</li><li>Products selling below breakeven, named</li><li>Every sale checked against the price that client agreed</li><li>Your rivals&rsquo; prices, kept beside your own</li><li>Businesses near your towns that are not yet on your book</li><li>What is running low, and a reorder built for you</li><li>Each item you buy: its rate over the months, by supplier</li><li>Today&rsquo;s dispatch: which transporter takes which order</li></ul></div><div><h3>Enterprise adds</h3><ul><li>Production: a queue worked out from open orders, a demand forecast, and the recipe and yield each line learns per unit made</li><li>Supply chain: record production runs and learn each recipe. For panel makers, the raw material to buy</li><li>The floor: the workflow board, where the hours went, and the manufacturer rollup</li><li>Operations: WhatsApp orders read in, what was asked for but not supplied, and orders that went out in more than one dispatch listed</li><li>The money: bank balance, cash calendar, what you can afford to buy, MSME defaulter notices</li><li>The controls: GST audit, team rankings, client KYC, win-back, the client map and the House Analyst</li><li>Also on Enterprise: suppliers ranked on price, on-time delivery and lead time, and a ship date for each open order from how fast each line makes it.</li><li>Cash calendar: the next four weeks in and out</li><li>Can you afford this purchase, answered in one card</li><li>Late-payment interest owed to you as a registered MSME</li><li>Salespeople ranked by sales, collections, margin and new clients</li><li>One score per salesperson, on weights you set</li><li>Each salesperson&rsquo;s products, best product and collection rate</li><li>Sales targets, and the year so far against them</li><li>Contests with prizes: new clients, collection, one product, profit</li><li>Your clients by town, sized by sales</li><li>The towns each salesperson reaches, on a map</li><li>Clients overdue for an order, sorted into who is worth a call</li><li>A production queue, recipes and a demand forecast</li><li>WhatsApp orders read in; what was asked for and not supplied</li><li>Findings from your books, raised before you ask</li></ul></div><div><h3>Tycoon adds</h3><ul><li>Portfolio: every company on one screen</li><li>Group overview: every company compared and totalled</li><li>A compliance calendar of what is due, for every company</li><li>Each company in its own window</li><li>Everything in Enterprise, for the whole group</li><li>Also on Tycoon: one morning list across every company, most urgent first, and Rules watch, which shows new RBI notices and tax news with the source and date of each, marked when no official source confirms it. Rules watch stays off until you turn it on.</li></ul></div></div></details>
     <p class="ladder-note">Built for the owner and the leadership seat. Your staff keep working in the software they already use; NORTHLAMP reads it. Logins: Free 1; Pro 1, plus a free read-only login for your CA; Enterprise 10 and Tycoon 25, each plus a CA login. On Enterprise and Tycoon, more logins come in packs of 5. PCs: 1 / 1 / 3 / 5.<br>* Warehouse: one company in your accounting software belonging to the same firm (same PAN), in any state. Godowns inside one company are not counted. A different PAN is a separate business.</p>
     <p class="ladder-note">Prices in rupees. No GST is charged at present. A pack of 5 more logins on Enterprise or Tycoon: &#8377;15,000 once, then &#8377;3,750 a year.</p>
-    <p class="ladder-note">These plans apply to licences issued from Update 55. Existing licences keep their terms.</p>
+    <p class="ladder-note">These plans apply to licences issued from Update 55. Existing licences keep their terms. The app needs to reach our licence service at least once every 45 days to keep reading your accounting data.</p>
     <p class="ladder-cta"><a data-goatcounter-click="key-1" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20free%20key.">Ask us for a Free key</a>, or <a data-goatcounter-click="demo-3" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">book a demo</a> and a 14-day access code, on WhatsApp.</p>
     <p class="ladder-note">What do you think of NORTHLAMP? <a data-goatcounter-click="feedback" href="mailto:hello@northlamp.in?subject=Feedback%20on%20NORTHLAMP">Write to us</a>.</p>
   </div>
 </section>
-<section class="band panels">
-  <div class="wrap pair">
-    <div id="ask">
-      <h2>See it in a demo</h2>
-      <ul class="plain">
-        <li><a data-goatcounter-click="demo-4" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">Book a demo on WhatsApp</a> at +91 90235 16477, or by e-mail: <a href="mailto:hello@northlamp.in?subject=Demo%20request">hello@northlamp.in</a>.</li>
-      </ul>
-    </div>
-    <div class="panel">
-      <h2>Your books are kept on your PC.</h2>
-      <p class="lede">Every internet feature is listed in Settings, and one switch stops them all.</p>
-      <ul class="plain">
+<section class="band panels" id="data" aria-labelledby="data-h">
+  <div class="wrap">
+    <h2 id="data-h">Your books are kept on your PC.</h2>
+    <p class="lede">Every internet feature is listed in Settings, and one switch stops them all.</p>
+    <ul class="plain three">
         <li>Reads on your device. Your books stay on your PC.</li>
         <li>Before your books open, Windows asks if it is you: Windows Hello (face, fingerprint or PIN) or your password. It stays on unless you turn it off.</li>
+        <li>Apart from the weekly version check, the daily licence check and the WhatsApp buttons you press, only internet features that are switched on send anything. Settings lists each one, what it sends and where. The version and licence checks carry no figures from your books.</li>
+    </ul>
+    <div class="faq"><details><summary>Locks, recovery codes, sharing and the internet log</summary>
+      <ul class="plain">
         <li>Lock your book and the book file is sealed with AES&#8209;256. A copy will not open on another PC without two of your three recovery codes.</li>
         <li>Lose the PC, keep the book: any two of your three recovery codes open it on a new one.</li>
         <li>Sharing with your other laptops goes through a folder you choose. Notes are always encrypted; the laptops&rsquo; copy of the book is encrypted when your book is locked. You add each laptop; remove one and the key changes.</li>
         <li>Every internet feature the app opens itself has a switch, and one switch stops them all. Folders synced by OneDrive or Google Drive are uploaded by that service, not by NORTHLAMP.</li>
         <li>A log shows every connection the app itself has made, and every one it refused.</li>
-        <li>Apart from the weekly version check, the daily licence check and the WhatsApp buttons you press, only internet features that are switched on send anything. Settings lists each one, what it sends and where. The version and licence checks carry no figures from your books.</li>
         <li>On Free, internet features start switched on. On paid plans and trials they start switched off, except the weekly version check, the daily licence check and the WhatsApp buttons, which open only when you press one.</li>
-      </ul>
-      <p>In the demo, we show you every one of these working.</p>
-    </div>
+      </ul></details></div>
   </div>
 </section>
 
@@ -436,8 +438,17 @@
     </div>
   </div>
 </section>
+<section class="band white last" id="ask" aria-labelledby="ask-h">
+  <div class="wrap">
+    <h2 id="ask-h">See it in a demo</h2>
+    <p class="lede">We show you the app, and every privacy control above working.</p>
+    <p class="cta"><a data-goatcounter-click="demo-4" class="btn" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">Book a demo on WhatsApp</a></p>
+    <p>+91 90235 16477, or e-mail <a href="mailto:hello@northlamp.in?subject=Demo%20request">hello@northlamp.in</a>.</p>
+  </div>
+</section>
 </main>
 
+<a class="btn thumb" id="thumb" data-goatcounter-click="demo-thumb" href="https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.">Book a demo on WhatsApp</a>
 <footer>
   <div class="wrap">
     <span>NORTHLAMP<sup class="tm">&trade;</sup>. Made by Krupesh Prajapati.</span>
@@ -449,12 +460,17 @@
   </div>
 </footer>
 <script>
-(function(){var P={Free:["See the business","Your sales, clients and money owed, laid out the way an owner reads them."],Pro:["Trade with an edge","Reads your books live, with reorder lists, purchases and payment reminders, for you and your CA."],Enterprise:["Make at scale","Adds raw material to buy, bank and cash, team rankings, 10 logins and up to three warehouses of the same firm."],Tycoon:["Own several","Three businesses with up to three warehouses each, 25 logins, the group overview and the compliance calendar."]};
+(function(){var P={Free:["See the business","Your sales, clients and money owed, laid out the way an owner reads them."],Pro:["Trade with an edge","Reads your books live, with reorder lists, purchases and payment reminders, for you and your CA."],Enterprise:["Make at scale","Adds production planning, bank and cash, team rankings, 10 logins and up to three warehouses of the same firm."],Tycoon:["Own several","Three businesses with up to three warehouses each, 25 logins, the group overview and the compliance calendar."]};
 function mark(n){document.querySelectorAll("#ladder .rung").forEach(function(r){r.classList.toggle("fit",r.querySelector("h3").textContent.indexOf(n+":")===0)});}
 var PR={Free:"₹0",Pro:"₹24,000 once, then ₹6,000 a year",Enterprise:"₹1,20,000 once, then ₹30,000 a year",Tycoon:"₹2,00,000 once, then ₹50,000 a year"};
 function card(n){return '<h3>'+n+'</h3><p class="f-tag">'+P[n][0]+'</p><p>'+P[n][1]+'</p><p class="f-price">'+PR[n]+'</p><a class="btn" href="'+(n==="Free"?"https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20free%20key.":"https://wa.me/919023516477?text=Hello%20NORTHLAMP%2C%20I%20would%20like%20a%20demo.")+'" data-goatcounter-click="'+(n==="Free"?"key-finder":"demo-finder")+'">'+(n==="Free"?"Ask for a free key on WhatsApp":"Book a demo on WhatsApp")+'</a>';}
 document.querySelector("#finder form").addEventListener("change",function(e){document.getElementById("ans").innerHTML=card(e.target.value);mark(e.target.value);if(window.goatcounter&&goatcounter.bind_events)goatcounter.bind_events();});})();
 </script>
 <script data-goatcounter="https://northlamp.goatcounter.com/count" async src="shared/stats/goatcounter-count.js"></script>
+<script>
+(function(){var t=document.getElementById("thumb");if(!t||!("IntersectionObserver" in window))return;var on=new Set();
+var o=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?on.add(e.target):on.delete(e.target);});t.hidden=on.size>0;});
+document.querySelectorAll("a.btn:not(#thumb)").forEach(function(a){o.observe(a);});})();
+</script>
 <script src="shared/motion/upgrades.js" defer></script></body>
 </html>
